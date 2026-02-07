@@ -1,0 +1,8 @@
+C:\Users\José Barros Gonzále\source\repos\MiPrimerServer\MiPrimerServer\bin\Release\MiPrimerServer.exe.config
+C:\Users\José Barros Gonzále\source\repos\MiPrimerServer\MiPrimerServer\bin\Release\MiPrimerServer.exe
+C:\Users\José Barros Gonzále\source\repos\MiPrimerServer\MiPrimerServer\bin\Release\MiPrimerServer.pdb
+C:\Users\José Barros Gonzále\source\repos\MiPrimerServer\MiPrimerServer\obj\Release\MiPrimerServer.csproj.AssemblyReference.cache
+C:\Users\José Barros Gonzále\source\repos\MiPrimerServer\MiPrimerServer\obj\Release\MiPrimerServer.csproj.CoreCompileInputs.cache
+C:\Users\José Barros Gonzále\source\repos\MiPrimerServer\MiPrimerServer\obj\Release\MiPrimerServer.exe
+C:\Users\José Barros Gonzále\source\repos\MiPrimerServer\MiPrimerServer\obj\Release\MiPrimerServer.pdb
+C:\Users\José Barros Gonzále\source\repos\MiPrimerServer\MiPrimerServer\obj\Release\MiPrimerServer.exe.config
